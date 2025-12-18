@@ -6,14 +6,16 @@
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
-    "@remotion/cli": "4.0.393",
-    "@remotion/zod-types": "4.0.393",
+    "@remotion/cli": "^4.0.393",
+    "@remotion/player": "^4.0.393",
+    "@remotion/renderer": "^4.0.393",
+    "@remotion/tailwind-v4": "4.0.393",
+    "@remotion/zod-types": "^4.0.393",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "remotion": "4.0.393",
-    "zod": "3.22.3",
-    "@remotion/tailwind-v4": "4.0.393",
-    "tailwindcss": "4.0.0"
+    "remotion": "^4.0.393",
+    "tailwindcss": "4.0.0",
+    "zod": "3.22.3"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.393",
